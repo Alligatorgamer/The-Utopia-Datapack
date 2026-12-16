@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_creator_music_box",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:jukebox_playable": "utopia:a_hero_loses_everyday",
+                "minecraft:item_model": "utopia:music_disc_a_hero_loses_everyday",
+                "minecraft:lore": [
+                  {
+                    "text": "ѕɪɴɴᴇʀ᾽ѕ ѕʜᴀɴᴛʏ",
+                    "color": "gray"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

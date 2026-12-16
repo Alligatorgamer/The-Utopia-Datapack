@@ -1,0 +1,9 @@
+{
+    "comparator_output": 11,
+    "description": "Silverstein - A Hero Loses Everyday",
+    "length_in_seconds": 192,
+    "sound_event": {
+        "sound_id": "utopia:music_disc.a_hero_loses_everyday",
+        "range": 64.0
+    }
+}

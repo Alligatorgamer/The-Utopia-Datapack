@@ -1,0 +1,49 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/professional"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/the_town"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/adaptation"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/love_in_the_sky"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/belong_to_the_world"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/wanderlust"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/kiss_land"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/pretty"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/tears_in_the_rain"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "utopia:items/music/odd_look"
+        }
+      ]
+    }
+  ]
+}
