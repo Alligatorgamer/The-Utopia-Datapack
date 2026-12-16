@@ -157,7 +157,8 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "utopia:random_disc"
+          "value": "utopia:items/random_disc",
+          "weight": 5
         }
       ],
       "rolls": 1

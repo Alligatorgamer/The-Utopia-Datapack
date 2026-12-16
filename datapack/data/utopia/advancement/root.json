@@ -1,28 +1,35 @@
 {
-  "criteria": {
-    "join": {
-      "trigger": "minecraft:impossible"
-    }
-  },
   "display": {
-    "announce_to_chat": false,
-    "background": "minecraft:gui/advancements/backgrounds/stone",
-    "description": {
-      "translate": "Welcome to The Utopia!"
-    },
     "icon": {
-      "count": 1,
-      "id": "minecraft:purple_concrete"
+      "id": "minecraft:beacon"
     },
-    "show_toast": false,
-    "title": {
-      "translate": "The Utopia"
+    "title": "The Utopia",
+    "description": "Welcome to The Utopia Everlasting - Sinner's Shanty!",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:block/smooth_basalt"
+  },
+  "criteria": {
+    "enter_world": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "dimension": "minecraft:overworld"
+            }
+          }
+        }
+      }
     }
   },
   "requirements": [
     [
-      "join"
+      "enter_world"
     ]
-  ],
-  "sends_telemetry_event": true
+  ]
 }

@@ -214,11 +214,15 @@
           },
           "name": "minecraft:diamond_nautilus_armor",
           "weight": 2
-        },
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "utopia:random_disc",
-          "weight": 3
+          "value": "utopia:items/random_disc"
         }
       ],
       "rolls": 1

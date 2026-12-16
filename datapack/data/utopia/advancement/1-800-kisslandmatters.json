@@ -1,0 +1,104 @@
+{
+  "parent": "utopia:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:jukebox",
+      "components": {
+        "minecraft:item_model": "utopia:music_disc_adaptation"
+      }
+    },
+    "title": {
+      "text": "1-800-KISSLANDMATTERS",
+      "color": "green"
+    },
+    "description": "Hold all Kiss Land music discs at once.",
+    "show_toast": true,
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "hold_all_discs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_professional"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_the_town"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_adaptation"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_love_in_the_sky"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_belong_to_the_world"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_wanderlust"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_kiss_land"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_pretty"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_tears_in_the_rain"
+              }
+            }
+          },
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "utopia:item": "music_disc_odd_look"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "hold_all_discs"
+    ]
+  ]
+}

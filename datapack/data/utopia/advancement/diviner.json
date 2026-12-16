@@ -3,11 +3,7 @@
     "icon": {
       "id": "minecraft:paper",
       "components": {
-        "minecraft:custom_model_data": {
-          "floats": [
-            10110
-          ]
-        }
+        "minecraft:item_model": "utopia:diviner_plushie_new"
       }
     },
     "title": "Hey, Diviner?",

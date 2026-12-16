@@ -17,7 +17,10 @@
                     "text": "ѕɪɴɴᴇʀ᾽ѕ ѕʜᴀɴᴛʏ",
                     "color": "gray"
                   }
-                ]
+                ],
+                "minecraft:custom_data": {
+                  "utopia:item": "music_disc_odd_look"
+                }
               }
             }
           ]
