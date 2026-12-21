@@ -1,0 +1,50 @@
+{
+  "description": {
+    "translate": "enchantment.utopia.axeing",
+    "color": "#ffffff",
+    "fallback": "Recoil"
+  },
+  "supported_items": "#minecraft:enchantable/sharp_weapon",
+  "primary_items": "#minecraft:swords",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 5,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "effect": {
+          "type": "minecraft:explode",
+          "damage_type": "minecraft:wind_charge",
+          "knockback_multiplier": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.01,
+          "block_interaction": "none",
+          "sound": "minecraft:entity.wind_charge.wind_burst",
+          "small_particle": {
+            "type": "minecraft:gust_emitter_small"
+          },
+          "large_particle": {
+            "type": "minecraft:gust_emitter_large"
+          }
+        },
+        "enchanted": "attacker",
+        "affected": "attacker"
+      }
+    ]
+  }
+}

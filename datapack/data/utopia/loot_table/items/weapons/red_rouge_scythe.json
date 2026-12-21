@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier"
+: [
+            {
+              "type": "minecraft:set_name",
+              "name": [
+                {
+                  "translate": "item.utopia.red_rouge_scythe",
+                  "fallback": "Red Rouge Scythe",
+                  "color": "#ff0000",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "utopia:red_rouge_scythe",
+                "minecraft:custom_data": {
+                  "utopia:item": "red_rouge_scythe"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:sharpness": 5,
+                  "utopia:siphoning": 1
+                },
+                 "minecraft:max_damage": 1742
+              }
+            },
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:attack_damage",
+                  "id": "base_attack_damage",
+                  "amount": 9,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "attribute": "minecraft:attack_speed",
+                  "id": "base_attack_speed",
+                  "amount": -3.4,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "id": "entity_interaction_range",
+                  "attribute": "minecraft:entity_interaction_range",
+                  "amount": 1.4,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "id": "sweeping_damage_ratio",
+                  "attribute": "minecraft:sweeping_damage_ratio",
+                  "amount": 1,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+execute as @a[tag=utopia.golden_sword.use] run scoreboard players add @s utopia.golden_longsword.effectTimer 1
+execute as @a[tag=utopia.golden_sword.use,scores={utopia.golden_longsword.effectTimer=1}] run function utopia:items/golden_longsword_effect_remove

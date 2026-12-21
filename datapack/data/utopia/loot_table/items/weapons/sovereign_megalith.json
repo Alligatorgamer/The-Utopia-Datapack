@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier"
+: [
+            {
+              "type": "minecraft:set_name",
+              "name": [
+                {
+                  "translate": "item.utopia.sovereign_megalith",
+                  "fallback": "Sovereign Megalith",
+                  "color": "#fcba03",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "utopia:sovereign_megalith",
+                "minecraft:custom_data": {
+                  "utopia:item": "sovereign_megalith"
+                },
+                "minecraft:enchantments": {
+                  "minecraft:sharpness": 5
+                },
+                 "minecraft:max_damage": 2742
+              }
+            },
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:attack_damage",
+                  "id": "base_attack_damage",
+                  "amount": 11,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "attribute": "minecraft:attack_speed",
+                  "id": "base_attack_speed",
+                  "amount": -3.6,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "id": "entity_interaction_range",
+                  "attribute": "minecraft:entity_interaction_range",
+                  "amount": 2.2,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

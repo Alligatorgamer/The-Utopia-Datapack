@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier"
+: [
+            {
+              "type": "minecraft:set_name",
+              "name": [
+                {
+                  "translate": "item.utopia.gilded_amethyst_rapier",
+                  "fallback": "Gilded Amethyst Rapier",
+                  "color": "#fcba03",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "utopia:gilded_amethyst_rapier",
+                "minecraft:custom_data": {
+                  "utopia:item": "gilded_amethyst_rapier"
+                },
+                "minecraft:enchantments": {
+                  "utopia:crystalizing": 1,
+                  "minecraft:sharpness": 5
+                },
+                 "minecraft:max_damage": 1742
+              }
+            },
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:attack_damage",
+                  "id": "base_attack_damage",
+                  "amount": 5,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "attribute": "minecraft:attack_speed",
+                  "id": "base_attack_speed",
+                  "amount": -1.4,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "id": "entity_interaction_range",
+                  "attribute": "minecraft:entity_interaction_range",
+                  "amount": 1.2,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
